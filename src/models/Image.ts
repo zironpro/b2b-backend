@@ -12,7 +12,7 @@ const ImageSchema = new Schema<IImage>(
   {
     filename: { type: String, required: true },
     contentType: { type: String, required: true },
-    data: { type: Schema.Types.Buffer, required: true },
+    data: { type: Buffer, required: true },
   },
   { timestamps: true }
 );

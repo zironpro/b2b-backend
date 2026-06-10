@@ -12,6 +12,7 @@ async function seedAdmin() {
     console.log("Connected to database at:", MONGODB_URI);
 
     const admins = [
+      { name: "B2 Pro Admin", email: "admin@b2pro.com", password: "Admin@123" },
       { name: "Super Admin", email: "admin@healthcare.com", password: "SecureAdminPassword123!" },
       { name: "Super Admin", email: "admin@gmail.com", password: "SecureAdminPassword123!" }
     ];
@@ -37,6 +38,7 @@ async function seedAdmin() {
     }
 
     console.log("Seeding complete! Log in credentials:");
+    console.log("Email: admin@b2pro.com       Password: Admin@123");
     console.log("Email: admin@healthcare.com  Password: SecureAdminPassword123!");
     console.log("Email: admin@gmail.com       Password: SecureAdminPassword123!");
     process.exit(0);
